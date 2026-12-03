@@ -115,6 +115,7 @@ Please feel free to create [pull requests](https://github.com/urduhack/awesome-u
 - [Urdu N-grams, 2020](https://www.kaggle.com/tafseerahmed/urdu-ngrams) - Uni-Gram, Bi-Gram, Tri-Gram and Tetra-Gram
 - [CLE Urdu Books N-Grams](https://www.cle.org.pk/clestore/cleurdungrams.htm)
 - [Roman Urdu Lexical Normalization, 2019](https://github.com/abdulrafae/normalization)
+- [Pushto Dictionary — 1,000-Word Pashto-Urdu Lexicon Sample](https://zenodo.org/records/24692597) - Pashto headwords with Urdu and English glosses, romanization, and part-of-speech tags (CC BY 4.0)
 
 ### Urdu Speech Datasets
 
